@@ -9,12 +9,10 @@ OUT_M3U = BASE_DIR / "citynet_portal.m3u"
 PLAYLIST_TITLE = "ORXAN USTA 0508932436"
 
 SOURCES = [
-    # Əvvəlki portallar
     "https://yoda.az",
     "https://kinon.az/",
     "https://kontakttv.az/az",
     "https://www.citynet.az",
-    # Rəsmi və canlı Azərbaycan TV səhifələri
     "https://aztv.az/live-tv",
     "https://idmantv.az",
     "https://itv.az",
@@ -27,7 +25,6 @@ SOURCES = [
     "https://xezertv.az",
     "https://www.atv.az",
     "https://medeniyyettv.az",
-    # Ümumi canlı TV kataloqları və açıq mənbələr
     "https://operativmm.az/az/canli-tv",
     "https://canlitv.com/azerbaycan-kanallari",
     "https://www.canlitv.vin/kanallar/azerbaycan",
@@ -68,13 +65,53 @@ AZ_ORDER = [
     "Sirius TV HD",
 ]
 
+URL_CHANNEL_MAP = [
+    ("space", "Space TV"),
+    ("dunyatv", "Dünya TV"),
+    ("ictimai", "İctimai TV"),
+    ("atv", "ATV Azərbaycan"),
+    ("azertv", "Az TV"),
+    ("/aztv", "Az TV"),
+    ("/az/", "Az TV"),
+    ("xazartv", "Xəzər TV"),
+    ("xezer", "Xəzər TV"),
+    ("arb24", "ARB 24"),
+    ("arbgunesh", "ARB Güneş"),
+    ("arbkepez", "ARB Kəpəz"),
+    ("/arb", "ARB TV"),
+    ("kanals", "Kanal S"),
+    ("kanal12", "Kanal 12"),
+    ("bakutv", "Baku TV"),
+    ("realtv", "Real TV"),
+    ("/real/", "Real TV"),
+    ("apatv", "APA TV"),
+    ("apastream", "APA TV"),
+    ("ftv", "FTV"),
+    ("ayaz", "Ayaz TV"),
+    ("azstar", "Azstar TV HD"),
+    ("eltv", "EL TV"),
+    ("kntv", "KNTV"),
+    ("showplus", "Show Plus"),
+    ("myshow", "Show Plus"),
+    ("konultv", "Könül TV"),
+    ("sonumidtv", "Son Ümid TV"),
+    ("medeniyyet", "Mədəniyyət TV"),
+    ("idman", "İdman TV"),
+    ("cbc", "CBC TV"),
+    ("qafkaz", "Qafqaz TV"),
+    ("mtvaz", "MTV Azərbaycan"),
+    ("biznestv", "Biznes TV"),
+    ("qebele", "Qəbələ TV"),
+    ("vilayet", "Vilayət TV"),
+]
+
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
 
-M3U8_RE = re.compile(r"""https?://[^\s"'<>\\]+\.m3u8(?:[^\s"'<>\\]*)?""", re.I)
-REL_M3U8_RE = re.compile(r"""["'](/[^"'\s<>\\]+\.m3u8(?:[^"'\s<>\\]*)?)["']""", re.I)
+M3U8_RE = re.compile(r"""https?://[^\s"'<>\\)\]]+\.m3u8(?:[^\s"'<>\\)\]]*)?""", re.I)
+REL_M3U8_RE = re.compile(r"""["'](/[^"'\s<>\\)\]]+\.m3u8(?:[^"'\s<>\\)\]]*)?)["']""", re.I)
 ASSET_RE = re.compile(r"""(?:src|href|data-src|file|url)\s*[:=]\s*["']([^"']+)["']""", re.I)
 TITLE_RE = re.compile(r"""<title[^>]*>(.*?)</title>""", re.I | re.S)
 
@@ -90,13 +127,19 @@ def clean_html(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-def get_page_title(text: str, fallback: str) -> str:
-    m = TITLE_RE.search(text)
-    if not m:
-        return fallback
-    title = clean_html(m.group(1))
-    title = re.split(r"\s*[-|–—]\s*", title)[0].strip()
-    return title or fallback
+def clean_url(u: str) -> str:
+    u = (u or "").strip().rstrip(").,;\"'")
+    if "rtmp:" in u.lower():
+        return ""
+    return u
+
+
+def match_by_url(u: str) -> str | None:
+    low = u.lower()
+    for key, ch_name in URL_CHANNEL_MAP:
+        if key in low:
+            return ch_name
+    return None
 
 
 def match_az_order(text: str) -> tuple[int, str] | None:
@@ -108,33 +151,33 @@ def match_az_order(text: str) -> tuple[int, str] | None:
     return None
 
 
-def guess_name(text: str, url: str, page_title: str, host: str) -> str:
+def get_page_title(text: str, fallback: str) -> str:
+    m = TITLE_RE.search(text)
+    if not m:
+        return fallback
+    title = clean_html(m.group(1))
+    title = re.split(r"\s*[-|–—]\s*", title)[0].strip()
+    return title or fallback
+
+
+def guess_name(text: str, url: str, page_title: str, host: str) -> tuple[str, bool]:
+    by_url = match_by_url(url)
+    if by_url:
+        return by_url, True
+
     pos = text.find(url)
-    snippet = clean_html(text[max(0, pos - 300): min(len(text), pos + 300)]) if pos != -1 else ""
-    az_match = match_az_order(f"{snippet} {page_title} {url}")
+    snippet = clean_html(text[max(0, pos - 250): min(len(text), pos + 250)]) if pos != -1 else ""
+    az_match = match_az_order(f"{snippet} {page_title}")
     if az_match:
-        return az_match[1]
-
-    if snippet:
-        m = re.search(
-            r"([A-ZƏĞÜŞÖÇİ][A-Za-z0-9əğüşöçİĞÜŞÖÇ\s\.\-]{1,30}(?:\s+TV|\s+HD)?)",
-            snippet,
-        )
-        if m:
-            cand = m.group(1).strip(" -|–—:.,")
-            if len(cand) >= 2 and not cand.lower().startswith("http"):
-                return cand
-
-    if page_title and page_title.lower() not in ("home", "ana səhifə", "index", "citynet"):
-        return page_title
+        return az_match[1], True
 
     parts = [p for p in urlparse(url).path.strip("/").split("/") if p]
     for part in reversed(parts):
         clean_p = re.sub(r"\.m3u8$", "", part, flags=re.I)
-        if clean_p.lower() not in ("index", "mono", "playlist", "live", "stream"):
-            return clean_p.replace("-", " ").replace("_", " ").strip().title()
+        if clean_p.lower() not in ("index", "mono", "playlist", "live", "stream", "video", "main", "720p", "1080p"):
+            return clean_p.replace("-", " ").replace("_", " ").strip().title(), False
 
-    return f"Kanal ({host})"
+    return f"Kanal ({host})", False
 
 
 def extract_m3u8_from_text(body: str, page_url: str, collected: dict[str, dict]) -> int:
@@ -145,7 +188,8 @@ def extract_m3u8_from_text(body: str, page_url: str, collected: dict[str, dict])
     raw_urls = [m.replace("\\/", "/").strip() for m in M3U8_RE.findall(body)]
     raw_urls += [urljoin(page_url, m.replace("\\/", "/")).strip() for m in REL_M3U8_RE.findall(body)]
 
-    for u in raw_urls:
+    for raw_u in raw_urls:
+        u = clean_url(raw_u)
         if not u.startswith(("http://", "https://")) or ".m3u8" not in u.lower():
             continue
         parsed = urlparse(u)
@@ -153,20 +197,21 @@ def extract_m3u8_from_text(body: str, page_url: str, collected: dict[str, dict])
             continue
         count += 1
         if u not in collected:
-            name = guess_name(body, u, page_title, host)
-            az_info = match_az_order(f"{name} {page_title} {u}")
+            name, is_az = guess_name(body, u, page_title, host)
+            az_info = match_az_order(name)
             if az_info:
                 rank = az_info[0]
-                final_name = az_info[1]
+                group = "Azərbaycan"
+            elif is_az:
+                rank = len(AZ_ORDER) + len(collected)
                 group = "Azərbaycan"
             else:
                 rank = 1000 + len(collected)
-                final_name = name
                 group = f"Portal - {host}"
 
             collected[u] = {
                 "rank": rank,
-                "name": final_name,
+                "name": name,
                 "group": group,
                 "referer": page_url,
                 "url": u,
