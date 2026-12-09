@@ -1,0 +1,39 @@
+name: Update 3 Portals M3U Every 3 Hours
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch m3u8 streams from kinon.az, kontakttv.az, citynet.az
+        run: python fetch_3portals.py
+
+      - name: Commit and push updated citynet_portal.m3u
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add citynet_portal.m3u
+          git commit -m "Auto update 3 portals M3U" || exit 0
+          git fetch origin main
+          git reset --soft origin/main
+          git add citynet_portal.m3u
+          git commit -m "Auto update 3 portals M3U"
+          git push origin main --force
