@@ -53,7 +53,7 @@ UA = (
 
 M3U8_RE = re.compile(r"""https?://[^\s"'<>\\]+\.m3u8(?:[^\s"'<>\\]*)?""", re.I)
 REL_M3U8_RE = re.compile(r"""["'](/[^"'\s<>\\]+\.m3u8(?:[^"'\s<>\\]*)?)["']""", re.I)
-HREF_RE = re.compile(r"""href=["']([^"']+)["']""", re.I)
+ASSET_RE = re.compile(r"""(?:src|href|data-src|file|url)\s*[:=]\s*["']([^"']+)["']""", re.I)
 TITLE_RE = re.compile(r"""<title[^>]*>(.*?)</title>""", re.I | re.S)
 
 
@@ -68,8 +68,8 @@ def clean_html(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-def get_page_title(html: str, fallback: str) -> str:
-    m = TITLE_RE.search(html)
+def get_page_title(text: str, fallback: str) -> str:
+    m = TITLE_RE.search(text)
     if not m:
         return fallback
     title = clean_html(m.group(1))
@@ -86,9 +86,9 @@ def match_az_order(text: str) -> tuple[int, str] | None:
     return None
 
 
-def guess_name(html: str, url: str, page_title: str, host: str) -> str:
-    pos = html.find(url)
-    snippet = clean_html(html[max(0, pos - 300): min(len(html), pos + 300)]) if pos != -1 else ""
+def guess_name(text: str, url: str, page_title: str, host: str) -> str:
+    pos = text.find(url)
+    snippet = clean_html(text[max(0, pos - 300): min(len(text), pos + 300)]) if pos != -1 else ""
     az_match = match_az_order(f"{snippet} {page_title} {url}")
     if az_match:
         return az_match[1]
@@ -115,13 +115,13 @@ def guess_name(html: str, url: str, page_title: str, host: str) -> str:
     return f"Kanal ({host})"
 
 
-def extract_from_html(html: str, page_url: str, collected: dict[str, dict]) -> int:
+def extract_m3u8_from_text(body: str, page_url: str, collected: dict[str, dict]) -> int:
     count = 0
     host = urlparse(page_url).netloc
-    page_title = get_page_title(html, host)
+    page_title = get_page_title(body, host)
 
-    raw_urls = [m.replace("\\/", "/").strip() for m in M3U8_RE.findall(html)]
-    raw_urls += [urljoin(page_url, m.replace("\\/", "/")).strip() for m in REL_M3U8_RE.findall(html)]
+    raw_urls = [m.replace("\\/", "/").strip() for m in M3U8_RE.findall(body)]
+    raw_urls += [urljoin(page_url, m.replace("\\/", "/")).strip() for m in REL_M3U8_RE.findall(body)]
 
     for u in raw_urls:
         if not u.startswith(("http://", "https://")) or ".m3u8" not in u.lower():
@@ -131,7 +131,7 @@ def extract_from_html(html: str, page_url: str, collected: dict[str, dict]) -> i
             continue
         count += 1
         if u not in collected:
-            name = guess_name(html, u, page_title, host)
+            name = guess_name(body, u, page_title, host)
             az_info = match_az_order(f"{name} {page_title} {u}")
             if az_info:
                 rank = az_info[0]
@@ -170,25 +170,27 @@ def fetch_all_m3u8() -> list[dict]:
                 timeout=12,
                 allow_redirects=True,
             )
+            print(f"  -> Status: {r.status_code}, uzunluq: {len(r.text)}")
             if r.status_code != 200 or not r.text:
-                print(f"  -> Cavab alinmadi ({start_url}), kod: {r.status_code}")
                 continue
 
-            html = r.text
-            c_main = extract_from_html(html, r.url, collected)
+            body = r.text
+            c_main = extract_m3u8_from_text(body, r.url, collected)
             print(f"  -> Esas sehifede tapilan m3u8: {c_main}")
 
-            sub_urls: list[str] = []
-            for href in HREF_RE.findall(html):
-                full_u = urljoin(r.url, href)
+            candidate_urls: list[str] = []
+            for attr_u in ASSET_RE.findall(body):
+                full_u = urljoin(r.url, attr_u.replace("\\/", "/").strip())
                 p = urlparse(full_u)
-                if p.netloc == host and full_u not in visited:
+                if p.scheme in ("http", "https") and full_u not in visited:
                     low = full_u.lower()
-                    if any(k in low for k in ("tv", "live", "watch", "kanal", "kino", "film", "az", "stream", "player")):
+                    if p.netloc == host or any(
+                        k in low for k in ("tv", "live", "watch", "kanal", "kino", "film", "stream", "player", ".js", ".json")
+                    ):
                         visited.add(full_u)
-                        sub_urls.append(full_u)
+                        candidate_urls.append(full_u)
 
-            for sub_u in sub_urls[:80]:
+            for sub_u in candidate_urls[:120]:
                 try:
                     sr = requests.get(
                         sub_u,
@@ -197,7 +199,7 @@ def fetch_all_m3u8() -> list[dict]:
                         allow_redirects=True,
                     )
                     if sr.status_code == 200 and sr.text:
-                        extract_from_html(sr.text, sr.url, collected)
+                        extract_m3u8_from_text(sr.text, sr.url, collected)
                 except Exception:
                     pass
 
