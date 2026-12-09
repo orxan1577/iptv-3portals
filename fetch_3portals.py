@@ -9,9 +9,31 @@ OUT_M3U = BASE_DIR / "citynet_portal.m3u"
 PLAYLIST_TITLE = "ORXAN USTA 0508932436"
 
 SOURCES = [
+    # Əvvəlki portallar
+    "https://yoda.az",
     "https://kinon.az/",
     "https://kontakttv.az/az",
     "https://www.citynet.az",
+    # Rəsmi və canlı Azərbaycan TV səhifələri
+    "https://aztv.az/live-tv",
+    "https://idmantv.az",
+    "https://itv.az",
+    "https://www.arb.az",
+    "https://www.arb24.az",
+    "https://baku.tv/canli",
+    "https://realtv.az",
+    "https://apa.tv",
+    "https://spacetv.az",
+    "https://xezertv.az",
+    "https://www.atv.az",
+    "https://medeniyyettv.az",
+    # Ümumi canlı TV kataloqları və açıq mənbələr
+    "https://operativmm.az/az/canli-tv",
+    "https://canlitv.com/azerbaycan-kanallari",
+    "https://www.canlitv.vin/kanallar/azerbaycan",
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u",
+    "https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md",
+    "https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan",
 ]
 
 AZ_ORDER = [
