@@ -1,1 +1,364 @@
-
+#EXTM3U xtv-name="ORXAN USTA 0508932436"
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/space/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://az.tvstream.az/hls/stream8/stream.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Space TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+http://109.205.166.68/server124/space_tv/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Dünya TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/dunyatv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Dünya TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.118.50.218/dunyatv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/ictimaitele/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_ictimai/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İctimai TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+http://109.205.166.68/server124/ictimai_tv/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/atv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/apatv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://live.al-zahratv.com/live/playlist.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.81.184:8080/atvlive/atv-e1/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.81.184:8080/atv/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.81.184:8080/atv-2/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",ATV Azərbaycan
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.81.184:8080/atv-4/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",Ayaz TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Ayaz TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Ayaz TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/azertv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str.yodacdn.net/azertv/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://az.tvstream.az/hls/stream5/stream.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://az.tvstream.az/hls/stream9/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.32.44.154/aztv/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://yayin.netradyom.com:1935/live/on4/chunklist_w502451133.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",Qafqaz TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/qafkaz/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Xəzər TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/xazartv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Xəzər TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Xəzər TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/arb/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+http://85.132.81.184:8080/arb/live/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+http://109.205.166.68/server124/arb/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.81.184:8080/arb/live/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",Kanal S
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/start/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Kanal S
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/kanal35/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/arb24/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.32.44.154/arb24/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB 24
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.81.184:8080/arb24/live1/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/bakutv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Baku TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+https://rtmp.baku.tv/live/bakutv_720p.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/rmb/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/real/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.118.50.218/tmbaz/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.118.50.218/realtv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Real TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",APA TV
+#EXTVLCOPT:http-referrer=https://apa.tv/
+http://rtmp.apa.tv/@pagroup!23.m3u8
+#EXTINF:-1 group-title="Azərbaycan",APA TV
+#EXTVLCOPT:http-referrer=http://live.apa.tv/
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",FTV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azstar TV HD
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azstar TV HD
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Azstar TV HD
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/eltv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",EL TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.53.162:1935/live/eltv/chunklist_.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",KNTV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azərbaycan",KNTV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Show Plus
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Könül TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Son Ümid TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/medeniyyettele/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str.yodacdn.net/medeniyyettele/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.32.44.154/medeniyyet/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+https://str.yodacdn.net/medeniyyet/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İdman TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/idmantele/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Biznes TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/biznestv/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB Güneş
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/arbgunesh/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC TV
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str1.yodacdn.net/cbc/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",MTV Azərbaycan
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/mtvaz/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İdman TV
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str.yodacdn.net/idmantele/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",ARB Güneş
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.118.50.218/arbgunesh/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://185.118.50.218/cbc/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Vilayət TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://nl.livekadeh.com/hls2/vilayet.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+https://stream.cbctv.az:5443/LiveApp/streams/cbctv.m3u8
+#EXTINF:-1 group-title="Azərbaycan",CBC TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İdman TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
+http://109.205.166.68/server124/idman_az/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Kanal 12
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://yayin.netradyom.com:1935/live/kanal12/playist.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",ARB Kəpəz
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+http://85.132.81.184:8080/arbkepez/live/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Azərbaycan",Qəbələ TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
+https://qebele.tv/live/stream/index.m3u8?checkedby:hlscat.com
+#EXTINF:-1 group-title="Portal - yoda.az",Ntv
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/ntv/video.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Vip
+#EXTVLCOPT:http-referrer=https://yoda.az/
+https://str.yodacdn.net/vip/video.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Radio Respublica
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_respublica/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Radio Asan
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_asan/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Radio Real
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_real/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Naxcivanradio
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/naxcivanradio/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Radio Rmb
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_rmb/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",106Fm
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/106fm/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Radio Mediafm
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_mediafm/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Radio Int
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_int/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Radio Anten
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/radio_anten/index.m3u8
+#EXTINF:-1 group-title="Portal - yoda.az",Biznesradio
+#EXTVLCOPT:http-referrer=https://yoda.az/radio/
+https://str.yodacdn.net/biznesradio/index.m3u8
+#EXTINF:-1 group-title="Portal - www.aztv.az",Radio Respublica
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str2.yodacdn.net/radio_respublica/index.m3u8
+#EXTINF:-1 group-title="Portal - www.aztv.az",Radio Int
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str2.yodacdn.net/radio_int/index.m3u8
+#EXTINF:-1 group-title="Portal - itv.az",Itvstream
+#EXTVLCOPT:http-referrer=https://itv.az/main.js
+https://stream.itv.az/live/itvstream/playlist.m3u8
+#EXTINF:-1 group-title="Portal - itv.az",Tv
+#EXTVLCOPT:http-referrer=https://itv.az/main.js
+https://node19.connect.az:9081/tv/live/playlist.m3u8
+#EXTINF:-1 group-title="Portal - itv.az",Itv
+#EXTVLCOPT:http-referrer=https://itv.az/main.js
+https://itv-api.saffman.uk/itv.m3u8
+#EXTINF:-1 group-title="Portal - itv.az",Pl
+#EXTVLCOPT:http-referrer=https://itv.az/main.js
+https://node19.connect.az:8086/ch1/pl.m3u8
+#EXTINF:-1 group-title="Portal - canlitv.com",Index.Fmp4
+#EXTVLCOPT:http-referrer=https://canlitv.com/alvin-channel
+https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_14378e1002eb11ef9cb025207067897a/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Portal - canlitv.com",Hls
+#EXTVLCOPT:http-referrer=https://canlitv.com/btv-xeber
+https://btvxeber.com/hls/live/index.m3u8
+#EXTINF:-1 group-title="Portal - raw.githubusercontent.com",Anewz
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://svln.li/anewz.m3u8
+#EXTINF:-1 group-title="Portal - raw.githubusercontent.com",489
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
