@@ -1,0 +1,226 @@
+import re
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+import requests
+
+BASE_DIR = Path(__file__).resolve().parent
+OUT_M3U = BASE_DIR / "citynet_portal.m3u"
+
+PLAYLIST_TITLE = "ORXAN USTA 0508932436"
+
+SOURCES = [
+    "https://kinon.az/",
+    "https://kontakttv.az/az",
+    "https://www.citynet.az",
+]
+
+AZ_ORDER = [
+    "Space TV",
+    "Dünya TV",
+    "İctimai TV",
+    "ATV Azərbaycan",
+    "Az TV",
+    "Xəzər TV",
+    "ARB TV",
+    "Kanal S",
+    "Kanal 17",
+    "ARB 24",
+    "Baku TV",
+    "Real TV",
+    "APA TV",
+    "Şirvan TV",
+    "FTV",
+    "Ayaz TV",
+    "Azstar TV HD",
+    "EL TV",
+    "KNTV",
+    "Show Plus",
+    "Kanal 65 Music",
+    "Könül TV",
+    "Son Ümid TV",
+    "Max TV",
+    "Mahnı TV",
+    "Music Azerbaijan",
+    "Now Music AZ",
+    "Mədəniyyət TV",
+    "Sirius TV HD",
+]
+
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+)
+
+M3U8_RE = re.compile(r"""https?://[^\s"'<>\\]+\.m3u8(?:[^\s"'<>\\]*)?""", re.I)
+REL_M3U8_RE = re.compile(r"""["'](/[^"'\s<>\\]+\.m3u8(?:[^"'\s<>\\]*)?)["']""", re.I)
+HREF_RE = re.compile(r"""href=["']([^"']+)["']""", re.I)
+TITLE_RE = re.compile(r"""<title[^>]*>(.*?)</title>""", re.I | re.S)
+
+
+def norm(s: str) -> str:
+    s = (s or "").lower().replace("i̇", "i").replace("ı", "i")
+    s = re.sub(r"[^a-z0-9əğüşöç\s]", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def clean_html(s: str) -> str:
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def get_page_title(html: str, fallback: str) -> str:
+    m = TITLE_RE.search(html)
+    if not m:
+        return fallback
+    title = clean_html(m.group(1))
+    title = re.split(r"\s*[-|–—]\s*", title)[0].strip()
+    return title or fallback
+
+
+def match_az_order(text: str) -> tuple[int, str] | None:
+    nt = norm(text)
+    for idx, ch_name in enumerate(AZ_ORDER):
+        nc = norm(ch_name)
+        if nc and nc in nt:
+            return idx, ch_name
+    return None
+
+
+def guess_name(html: str, url: str, page_title: str, host: str) -> str:
+    pos = html.find(url)
+    snippet = clean_html(html[max(0, pos - 300): min(len(html), pos + 300)]) if pos != -1 else ""
+    az_match = match_az_order(f"{snippet} {page_title} {url}")
+    if az_match:
+        return az_match[1]
+
+    if snippet:
+        m = re.search(
+            r"([A-ZƏĞÜŞÖÇİ][A-Za-z0-9əğüşöçİĞÜŞÖÇ\s\.\-]{1,30}(?:\s+TV|\s+HD)?)",
+            snippet,
+        )
+        if m:
+            cand = m.group(1).strip(" -|–—:.,")
+            if len(cand) >= 2 and not cand.lower().startswith("http"):
+                return cand
+
+    if page_title and page_title.lower() not in ("home", "ana səhifə", "index", "citynet"):
+        return page_title
+
+    parts = [p for p in urlparse(url).path.strip("/").split("/") if p]
+    for part in reversed(parts):
+        clean_p = re.sub(r"\.m3u8$", "", part, flags=re.I)
+        if clean_p.lower() not in ("index", "mono", "playlist", "live", "stream"):
+            return clean_p.replace("-", " ").replace("_", " ").strip().title()
+
+    return f"Kanal ({host})"
+
+
+def extract_from_html(html: str, page_url: str, collected: dict[str, dict]) -> int:
+    count = 0
+    host = urlparse(page_url).netloc
+    page_title = get_page_title(html, host)
+
+    raw_urls = [m.replace("\\/", "/").strip() for m in M3U8_RE.findall(html)]
+    raw_urls += [urljoin(page_url, m.replace("\\/", "/")).strip() for m in REL_M3U8_RE.findall(html)]
+
+    for u in raw_urls:
+        if not u.startswith(("http://", "https://")) or ".m3u8" not in u.lower():
+            continue
+        parsed = urlparse(u)
+        if not parsed.netloc:
+            continue
+        count += 1
+        if u not in collected:
+            name = guess_name(html, u, page_title, host)
+            az_info = match_az_order(f"{name} {page_title} {u}")
+            if az_info:
+                rank = az_info[0]
+                final_name = az_info[1]
+                group = "Azərbaycan"
+            else:
+                rank = 1000 + len(collected)
+                final_name = name
+                group = f"Portal - {host}"
+
+            collected[u] = {
+                "rank": rank,
+                "name": final_name,
+                "group": group,
+                "referer": page_url,
+                "url": u,
+            }
+    return count
+
+
+def fetch_all_m3u8() -> list[dict]:
+    collected: dict[str, dict] = {}
+    visited: set[str] = set()
+
+    for start_url in SOURCES:
+        if start_url in visited:
+            continue
+        visited.add(start_url)
+        host = urlparse(start_url).netloc
+        print(f"Menbe yoxlanir: {start_url}")
+
+        try:
+            r = requests.get(
+                start_url,
+                headers={"User-Agent": UA, "Referer": start_url},
+                timeout=12,
+                allow_redirects=True,
+            )
+            if r.status_code != 200 or not r.text:
+                print(f"  -> Cavab alinmadi ({start_url}), kod: {r.status_code}")
+                continue
+
+            html = r.text
+            c_main = extract_from_html(html, r.url, collected)
+            print(f"  -> Esas sehifede tapilan m3u8: {c_main}")
+
+            sub_urls: list[str] = []
+            for href in HREF_RE.findall(html):
+                full_u = urljoin(r.url, href)
+                p = urlparse(full_u)
+                if p.netloc == host and full_u not in visited:
+                    low = full_u.lower()
+                    if any(k in low for k in ("tv", "live", "watch", "kanal", "kino", "film", "az", "stream", "player")):
+                        visited.add(full_u)
+                        sub_urls.append(full_u)
+
+            for sub_u in sub_urls[:80]:
+                try:
+                    sr = requests.get(
+                        sub_u,
+                        headers={"User-Agent": UA, "Referer": r.url},
+                        timeout=7,
+                        allow_redirects=True,
+                    )
+                    if sr.status_code == 200 and sr.text:
+                        extract_from_html(sr.text, sr.url, collected)
+                except Exception:
+                    pass
+
+        except Exception as e:
+            print(f"  -> Xeta ({start_url}): {e}")
+
+    items = list(collected.values())
+    items.sort(key=lambda x: (x["rank"], x["name"]))
+    return items
+
+
+def main() -> None:
+    items = fetch_all_m3u8()
+    lines = [f'#EXTM3U xtv-name="{PLAYLIST_TITLE}"']
+    for it in items:
+        lines.append(f'#EXTINF:-1 group-title="{it["group"]}",{it["name"]}')
+        if it.get("referer"):
+            lines.append(f'#EXTVLCOPT:http-referrer={it["referer"]}')
+        lines.append(it["url"])
+
+    OUT_M3U.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Cemi yazilan m3u8 sayi: {len(items)} | Fayl: {OUT_M3U.name}")
+
+
+if __name__ == "__main__":
+    main()
