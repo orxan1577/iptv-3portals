@@ -329,21 +329,6 @@ https://str.yodacdn.net/radio_anten/index.m3u8
 #EXTINF:-1 group-title="Portal - yoda.az",Biznesradio
 #EXTVLCOPT:http-referrer=https://yoda.az/radio/
 https://str.yodacdn.net/biznesradio/index.m3u8
-#EXTINF:-1 group-title="Portal - x.com",Ukupvcs5Lu2V4Dt
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2130349142073565184/pl/-ukupVCs5lU2V4dt.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",Seeiirq4Sxtfkcwg
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2130758964711497728/pl/SeEIiRQ4SXtfkcWG.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",Eeauz8Msomtncojf
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2130741733185167361/pl/EEAuz8MSoMTNcOjF.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",Fuh6V Rdwbadtzwz
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2130723825113530368/pl/Fuh6v-RDWbaDTZwz.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",1G21Gtjoov9K D48
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2130707453319024640/pl/1g21GTJoOv9k_D48.m3u8?tag=29
 #EXTINF:-1 group-title="Portal - www.aztv.az",Radio Respublica
 #EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
 https://str2.yodacdn.net/radio_respublica/index.m3u8
