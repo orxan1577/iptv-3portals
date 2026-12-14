@@ -329,18 +329,6 @@ https://str.yodacdn.net/radio_anten/index.m3u8
 #EXTINF:-1 group-title="Portal - yoda.az",Biznesradio
 #EXTVLCOPT:http-referrer=https://yoda.az/radio/
 https://str.yodacdn.net/biznesradio/index.m3u8
-#EXTINF:-1 group-title="Portal - x.com",Phlvuk78Wkxyhkra
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2131685834562981888/pl/pHLvuK78wKXyHkrA.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",Zfja25I39Wne391O
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2132092042020888576/pl/ZFJa25i39WnE391O.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",Am4Jdrk4Ibbnzsab
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2132065953760546816/pl/AM4Jdrk4IBbNZSAB.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",H1H H8J0Ljhzzzne
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2132047234187644928/pl/h1H_H8J0ljHzZZNE.m3u8?tag=29
 #EXTINF:-1 group-title="Portal - www.aztv.az",Radio Respublica
 #EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
 https://str2.yodacdn.net/radio_respublica/index.m3u8
