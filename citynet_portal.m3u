@@ -329,21 +329,6 @@ https://str.yodacdn.net/radio_anten/index.m3u8
 #EXTINF:-1 group-title="Portal - yoda.az",Biznesradio
 #EXTVLCOPT:http-referrer=https://yoda.az/radio/
 https://str.yodacdn.net/biznesradio/index.m3u8
-#EXTINF:-1 group-title="Portal - x.com",F6Ckwsjdmvyccina
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2132538784805982208/pl/F6CkwsjDmvYcCiNa.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",5Rxuimee6N0Ous6P
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2133291574209736704/pl/5RxUImee6n0OUs6P.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",3Fdrffwzcif2Eygm
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2133268646365683712/pl/3FDRFFwZciF2eygm.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",Bu3Zqlhcgawzjjwa
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2133260633399496704/pl/bu3zQLHcgaWzJjwa.m3u8?tag=29
-#EXTINF:-1 group-title="Portal - x.com",Ad2Ccu Pjjfhynu
-#EXTVLCOPT:http-referrer=https://x.com/aztvresmi
-https://video.twimg.com/amplify_video/2133237542212485120/pl/AD2cCu_PJjfhynU_.m3u8?tag=29
 #EXTINF:-1 group-title="Portal - www.aztv.az",Radio Respublica
 #EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
 https://str2.yodacdn.net/radio_respublica/index.m3u8
