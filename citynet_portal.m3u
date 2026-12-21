@@ -87,6 +87,9 @@ https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/mai
 #EXTVLCOPT:http-referrer=https://yoda.az/
 https://str.yodacdn.net/azertv/video.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str.yodacdn.net/azertv/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 https://az.tvstream.az/hls/stream5/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
@@ -234,6 +237,9 @@ https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
 #EXTVLCOPT:http-referrer=https://yoda.az/
 https://str.yodacdn.net/medeniyyettele/video.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str.yodacdn.net/medeniyyettele/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 http://185.32.44.154/medeniyyet/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Mədəniyyət TV
@@ -254,6 +260,9 @@ https://str1.yodacdn.net/cbc/video.m3u8
 #EXTINF:-1 group-title="Azərbaycan",MTV Azərbaycan
 #EXTVLCOPT:http-referrer=https://yoda.az/
 https://str.yodacdn.net/mtvaz/video.m3u8
+#EXTINF:-1 group-title="Azərbaycan",İdman TV
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str.yodacdn.net/idmantele/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",ARB Güneş
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 http://185.118.50.218/arbgunesh/video.m3u8
@@ -320,6 +329,12 @@ https://str.yodacdn.net/radio_anten/index.m3u8
 #EXTINF:-1 group-title="Portal - yoda.az",Biznesradio
 #EXTVLCOPT:http-referrer=https://yoda.az/radio/
 https://str.yodacdn.net/biznesradio/index.m3u8
+#EXTINF:-1 group-title="Portal - www.aztv.az",Radio Respublica
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str2.yodacdn.net/radio_respublica/index.m3u8
+#EXTINF:-1 group-title="Portal - www.aztv.az",Radio Int
+#EXTVLCOPT:http-referrer=https://www.aztv.az/live-tv/player/aztv1
+https://str2.yodacdn.net/radio_int/index.m3u8
 #EXTINF:-1 group-title="Portal - itv.az",Itvstream
 #EXTVLCOPT:http-referrer=https://itv.az/main.js
 https://stream.itv.az/live/itvstream/playlist.m3u8
