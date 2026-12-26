@@ -4,16 +4,13 @@
 https://str.yodacdn.net/space/video.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Space TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
-https://az.tvstream.az/hls/stream8/stream.m3u8
-#EXTINF:-1 group-title="Azərbaycan",Space TV
-#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Space TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
-https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+https://az.tvstream.az/hls/stream8/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Space TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
-https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Space TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/ShareASmile/FREE-IPTV/master/lists/azerbaijan.md
 http://109.205.166.68/server124/space_tv/index.m3u8
@@ -76,13 +73,13 @@ http://85.132.81.184:8080/atv-2/index.m3u8?checkedby:hlscat.com
 http://85.132.81.184:8080/atv-4/index.m3u8?checkedby:hlscat.com
 #EXTINF:-1 group-title="Azərbaycan",Ayaz TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Ayaz TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Ayaz TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
-#EXTINF:-1 group-title="Azərbaycan",Ayaz TV
-#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
-https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
 #EXTVLCOPT:http-referrer=https://yoda.az/
 https://str.yodacdn.net/azertv/video.m3u8
@@ -94,16 +91,19 @@ https://str.yodacdn.net/azertv/index.m3u8
 https://az.tvstream.az/hls/stream5/stream.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
-https://az.tvstream.az/hls/stream9/index.m3u8
+https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
-https://operativmm.az/tvs/az/stream9/index.m3u8
+https://az.tvstream.az/hls/stream9/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 http://185.32.44.154/aztv/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
 http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 group-title="Azərbaycan",Az TV
+#EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/iptv-org/iptv/master/streams/az.m3u
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
 #EXTINF:-1 group-title="Azərbaycan",Az TV
 #EXTVLCOPT:http-referrer=https://raw.githubusercontent.com/Hero355/iptv/master/Azerbaijan
 http://yayin.netradyom.com:1935/live/on4/chunklist_w502451133.m3u8?checkedby:hlscat.com
